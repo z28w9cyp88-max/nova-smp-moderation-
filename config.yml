@@ -1,0 +1,9 @@
+# MiniMessage gradient colors for Nova SMP branding
+prefix: '<gradient:#D8B4FE:#A855F7:#7E22CE><bold>Nova SMP</bold></gradient> <dark_gray>»</dark_gray> '
+# Higher number = higher staff rank. Configure permission weights for your staff groups.
+rank-weights:
+  nova.rank.helper: 10
+  nova.rank.mod: 20
+  nova.rank.admin: 30
+  nova.rank.owner: 100
+# Operators are treated as rank 100 unless sender is also an operator.
